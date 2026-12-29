@@ -48,3 +48,4 @@ coverage/
 *.db
 
 # Ignore folders
+previous-versions/data
